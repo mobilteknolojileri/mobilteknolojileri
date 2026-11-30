@@ -1,4 +1,4 @@
-<h1 align="center">Mehmet · Mobil Teknolojileri</h1>
+<h1 align="center">Mehmet · Goldsword</h1>
 
 <p align="center">
   <strong>Full-Stack &amp; Mobile Developer</strong><br />
