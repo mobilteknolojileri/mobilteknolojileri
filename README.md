@@ -36,7 +36,6 @@ Turkish is the running theme across the libraries, because most password and dic
 | **[zxcvbn-ts](https://github.com/zxcvbn-ts/zxcvbn)**<br /><sub>contributor</sub> | Turkish language pack with 30K frequency words and 10K Wikipedia entries. | [PR #315 merged](https://github.com/zxcvbn-ts/zxcvbn/pull/315) |
 | **[faker-js/faker](https://github.com/faker-js/faker)**<br /><sub>contributor</sub> | Turkish surname dataset extended from 198 to 370 entries. | [PR #3839 merged](https://github.com/faker-js/faker/pull/3839) |
 | **[react-native-password-intelligence](https://github.com/mobilteknolojileri/react-native-password-intelligence)**<br /><sub>author</sub> | Wraps zxcvbn-ts with a Turkish threat layer: regional wordlists and crack-time feedback. | [npm](https://www.npmjs.com/package/react-native-password-intelligence)&nbsp;· [RN Directory](https://reactnative.directory/package/react-native-password-intelligence)&nbsp;· [repo](https://github.com/mobilteknolojileri/react-native-password-intelligence) |
-| **[fabric-defect-detection](https://github.com/mobilteknolojileri/fabric-defect-detection)**<br /><sub>author</sub> | YOLOv8 detector for holes in fabric, exported through ONNX to TFLite and served by FastAPI to a Flutter client. mAP 95.1%. | [repo](https://github.com/mobilteknolojileri/fabric-defect-detection)&nbsp;· [report](https://github.com/mobilteknolojileri/fabric-defect-detection/blob/main/docs/project-report-tr.pdf) |
 | **[xiaomi-bootloader-unlocker](https://github.com/mobilteknolojileri/xiaomi-bootloader-unlocker)**<br /><sub>author</sub> | NTP-synced automation that lands inside Xiaomi's quota window. | [repo](https://github.com/mobilteknolojileri/xiaomi-bootloader-unlocker) |
 
 ## Core Stack
@@ -65,7 +64,6 @@ Turkish is the running theme across the libraries, because most password and dic
 
 - **Trakya University**&nbsp;· Mobile Technologies, 2023-2025&nbsp;· GPA 3.79 / 4.00
 - **SecHard**&nbsp;· Software engineering intern, 16 weeks&nbsp;· Docker microservices, Node.js APIs on MongoDB, Angular dashboards
-- **Conference paper**&nbsp;· *Willow Quantum Chip and Post-Quantum Security*, 12th International European Congress on Advanced Studies in Basic Sciences, Tirana, May 2025&nbsp;· [Abstract](https://www.iksadeurope.org/_files/ugd/614b1f_34785a6fae884c798ef81de7fd9dd7a4.pdf)&nbsp;· [Proceedings](https://www.iksadeurope.org/_files/ugd/614b1f_fe0a0192d21b4ec9b5f199e6bdad6c96.pdf)
 
 <p align="center">
   <img alt="GitHub streak" src="https://streak-stats.demolab.com?user=mobilteknolojileri&theme=github-dark-blue&hide_border=true&background=0D1117&ring=e6edf3&fire=e6edf3&currStreakLabel=8b949e&sideLabels=8b949e&dates=8b949e&card_width=495" />
